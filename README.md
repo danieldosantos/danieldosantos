@@ -37,5 +37,4 @@ Gosto de entender como as coisas funcionam por dentro e de transformar tarefa re
 ## Contato
 
 - Portfólio: https://danieldosantos.github.io/daniel-ferreira/
-- WhatsApp: (51) 98485-0955
 - E-mail: danieldosantosferreira@gmail.com
